@@ -1,40 +1,45 @@
-
 #include <stdio.h>
 
 struct Employee
 {
     int id;
     char name[50];
-    float salary;
+    float monthly_salary[3];
 };
 
 int main()
 {
     struct Employee e[5];
-    int i;
+    int i, j;
 
     for (i = 0; i < 5; i++)
     {
         printf("\nEnter details of employee %d:\n", i + 1);
-
         printf("Enter ID: ");
         scanf("%d", &e[i].id);
 
         printf("Enter name: ");
         scanf(" %49[^\n]", e[i].name);
 
-        printf("Enter salary: ");
-        scanf("%f", &e[i].salary);
+        printf("Enter salaries for 3 months: ");
+        for (j = 0; j < 3; j++)
+        {
+            scanf("%f", &e[i].monthly_salary[j]);
+        }
     }
 
-    printf("\nEmployee Details:\n");
-
+    printf("\n--- Employee Details ---\n");
     for (i = 0; i < 5; i++)
     {
-        printf("\nEmployee %d\n", i + 1);
-        printf("ID = %d\n", e[i].id);
-        printf("Name = %s\n", e[i].name);
-        printf("Salary = %.2f\n", e[i].salary);
+        float total = 0;
+        printf("\nEmployee %d: ID = %d, Name = %s\n", i + 1, e[i].id, e[i].name);
+        printf("Monthly Salaries: ");
+        for (j = 0; j < 3; j++)
+        {
+            printf("%.2f ", e[i].monthly_salary[j]);
+            total += e[i].monthly_salary[j];
+        }
+        printf("| 3-Month Total = %.2f\n", total);
     }
 
     return 0;

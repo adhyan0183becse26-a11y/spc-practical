@@ -4,33 +4,29 @@
 
 int main()
 {
-    int a, b;
+    int a, b, c, max;
     char ch;
-    float result;
 
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
+    printf("Enter three integers: ");
+    scanf("%d %d %d", &a, &b, &c);
 
-    printf("Larger number = %d\n", (a > b) ? a : b);
+    max = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+    printf("Maximum of three numbers = %d\n", max);
 
-    result = (float)a / b;
-    printf("Explicit type casting = %.2f\n", result);
+    printf("\n--- Type Casting ---\n");
+    float div_result = (float)a / b;
+    printf("int to float: (float)%d / %d = %.2f\n", a, b, div_result);
 
-    float x = 10.5;
-    int y = x;
+    float f = 19.75;
+    int i = (int)f;
+    printf("float to int: (int)%.2f = %d\n", f, i);
 
-    printf("Implicit type casting = %d\n", y);
-
-    printf("Enter an alphabet: ");
+    printf("Enter a character: ");
     scanf(" %c", &ch);
-
-    printf("%c is %s\n", ch,
-        (ch == 'a' || ch == 'e' || ch == 'i' ||
-         ch == 'o' || ch == 'u' ||
-         ch == 'A' || ch == 'E' || ch == 'I' ||
-         ch == 'O' || ch == 'U')
-        ? "Vowel" : "Consonant");
+    int ascii_val = (int)ch;
+    char next_char = (char)(ascii_val + 1);
+    printf("char to int: '%c' -> %d\n", ch, ascii_val);
+    printf("int to char: %d -> '%c'\n", ascii_val + 1, next_char);
 
     return 0;
 }
-

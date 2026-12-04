@@ -3,52 +3,43 @@
 
 int main()
 {
-    int n, i;
+    int i, n, sum = 0;
     int first = 0, second = 1, next;
-    int sum = 0;
 
-    printf("Enter number of terms: ");
-    scanf("%d", &n);
-
-    if (n <= 0)
-    {
-        printf("Enter a positive number");
-        return 0;
-    }
-
-    printf("\nFibonacci Series:\n");
-
-    for (i = 1; i <= n; i++)
+    printf("(a) First 10 Fibonacci numbers:\n");
+    for (i = 1; i <= 10; i++)
     {
         printf("%d ", first);
-
         next = first + second;
         first = second;
         second = next;
     }
 
-    printf("\n\nEven numbers and their sum:\n");
+    printf("\n\nEnter N for sum of even numbers: ");
+    scanf("%d", &n);
 
     for (i = 1; i <= n; i++)
     {
         if (i % 2 != 0)
             continue;
-
-        printf("%d ", i);
-        sum = sum + i;
+        sum += i;
     }
+    printf("(b) Sum of even numbers till %d = %d\n", n, sum);
 
-    printf("\nSum of even numbers = %d\n", sum);
-
-    printf("\nBreak statement demonstration:\n");
-
-    for (i = 1; i <= n; i++)
+    printf("\n(c) Loop with break, continue, and goto:\n");
+    for (i = 1; i <= 10; i++)
     {
-        if (i == 5)
+        if (i == 3)
+            continue;
+        if (i == 6)
             break;
-
+        if (i == 5)
+            goto jump_label;
         printf("%d ", i);
     }
+
+jump_label:
+    printf("\nJumped out of loop using goto when i = 5\n");
 
     return 0;
 }

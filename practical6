@@ -20,5 +20,11 @@ int main()
     printf("Double = %lf, Size = %zu bytes\n", f, sizeof(f));
     printf("Character = %c, Size = %zu bytes\n", g, sizeof(g));
 
+    printf("\nSample Arithmetic Operations:\n");
+    printf("a + b = %d\n", a + b);
+    printf("c - a = %ld\n", c - a);
+    printf("e * 2 = %.2f\n", e * 2);
+    printf("f / 2 = %.4lf\n", f / 2);
+
     return 0;
 }
