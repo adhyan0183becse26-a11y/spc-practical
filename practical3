@@ -1,0 +1,22 @@
+#include <stdio.h>
+#define PI 3.14
+#define AREA(r) (PI*r*r)
+
+int main()
+{
+    // Single line comment
+
+    /* Multi-line
+       comment */
+
+    float r, area;
+
+    printf("Enter radius: ");
+    scanf("%f", &r);
+
+    area = AREA(r);
+
+    printf("Area = %f", area);
+
+    return 0;
+}

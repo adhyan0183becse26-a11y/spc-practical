@@ -1,0 +1,33 @@
+
+#include <stdio.h>
+
+struct Distance
+{
+    int metre;
+    int centimetre;
+};
+
+int main()
+{
+    struct Distance d1, d2, sum;
+
+    printf("Enter first distance (metres centimetres): ");
+    scanf("%d %d", &d1.metre, &d1.centimetre);
+
+    printf("Enter second distance (metres centimetres): ");
+    scanf("%d %d", &d2.metre, &d2.centimetre);
+
+    sum.metre = d1.metre + d2.metre;
+    sum.centimetre = d1.centimetre + d2.centimetre;
+
+    if (sum.centimetre >= 100)
+    {
+        sum.metre += sum.centimetre / 100;
+        sum.centimetre %= 100;
+    }
+
+    printf("Total distance = %d metres and %d centimetres",
+           sum.metre, sum.centimetre);
+
+    return 0;
+}

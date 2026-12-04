@@ -1,0 +1,54 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int n, i;
+    int first = 0, second = 1, next;
+    int sum = 0;
+
+    printf("Enter number of terms: ");
+    scanf("%d", &n);
+
+    if (n <= 0)
+    {
+        printf("Enter a positive number");
+        return 0;
+    }
+
+    printf("\nFibonacci Series:\n");
+
+    for (i = 1; i <= n; i++)
+    {
+        printf("%d ", first);
+
+        next = first + second;
+        first = second;
+        second = next;
+    }
+
+    printf("\n\nEven numbers and their sum:\n");
+
+    for (i = 1; i <= n; i++)
+    {
+        if (i % 2 != 0)
+            continue;
+
+        printf("%d ", i);
+        sum = sum + i;
+    }
+
+    printf("\nSum of even numbers = %d\n", sum);
+
+    printf("\nBreak statement demonstration:\n");
+
+    for (i = 1; i <= n; i++)
+    {
+        if (i == 5)
+            break;
+
+        printf("%d ", i);
+    }
+
+    return 0;
+}

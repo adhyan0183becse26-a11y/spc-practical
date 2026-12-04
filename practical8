@@ -1,0 +1,36 @@
+
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+    char ch;
+    float result;
+
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("Larger number = %d\n", (a > b) ? a : b);
+
+    result = (float)a / b;
+    printf("Explicit type casting = %.2f\n", result);
+
+    float x = 10.5;
+    int y = x;
+
+    printf("Implicit type casting = %d\n", y);
+
+    printf("Enter an alphabet: ");
+    scanf(" %c", &ch);
+
+    printf("%c is %s\n", ch,
+        (ch == 'a' || ch == 'e' || ch == 'i' ||
+         ch == 'o' || ch == 'u' ||
+         ch == 'A' || ch == 'E' || ch == 'I' ||
+         ch == 'O' || ch == 'U')
+        ? "Vowel" : "Consonant");
+
+    return 0;
+}
+

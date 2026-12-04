@@ -1,0 +1,24 @@
+
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    short int b = 20;
+    long int c = 30000;
+    unsigned int d = 40;
+    float e = 12.5;
+    double f = 25.6789;
+    char g = 'A';
+
+    printf("Integer = %d, Size = %zu bytes\n", a, sizeof(a));
+    printf("Short Integer = %hd, Size = %zu bytes\n", b, sizeof(b));
+    printf("Long Integer = %ld, Size = %zu bytes\n", c, sizeof(c));
+    printf("Unsigned Integer = %u, Size = %zu bytes\n", d, sizeof(d));
+    printf("Float = %f, Size = %zu bytes\n", e, sizeof(e));
+    printf("Double = %lf, Size = %zu bytes\n", f, sizeof(f));
+    printf("Character = %c, Size = %zu bytes\n", g, sizeof(g));
+
+    return 0;
+}

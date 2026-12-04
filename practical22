@@ -1,0 +1,57 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int marks[5], i;
+    int a[2][2], b[2][2], sum[2][2];
+
+    printf("Enter marks of 5 students:\n");
+
+    for (i = 0; i < 5; i++)
+    {
+        scanf("%d", &marks[i]);
+    }
+
+    printf("\nStudent Marks:\n");
+
+    for (i = 0; i < 5; i++)
+    {
+        printf("Student %d = %d\n", i + 1, marks[i]);
+    }
+
+    printf("\nEnter elements of first 2x2 matrix:\n");
+
+    for (i = 0; i < 2; i++)
+    {
+        for (int j = 0; j < 2; j++)
+        {
+            scanf("%d", &a[i][j]);
+        }
+    }
+
+    printf("\nEnter elements of second 2x2 matrix:\n");
+
+    for (i = 0; i < 2; i++)
+    {
+        for (int j = 0; j < 2; j++)
+        {
+            scanf("%d", &b[i][j]);
+        }
+    }
+
+    printf("\nAddition of matrices:\n");
+
+    for (i = 0; i < 2; i++)
+    {
+        for (int j = 0; j < 2; j++)
+        {
+            sum[i][j] = a[i][j] + b[i][j];
+            printf("%d ", sum[i][j]);
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
