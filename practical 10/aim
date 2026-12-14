@@ -1,0 +1,22 @@
+PRACTICAL 10: DECISION-MAKING STATEMENTS
+
+AIM:
+To create a C program to calculate grades based on marks using if-else and else-if ladder statements and implement switch-case statements.
+
+CONCEPTS USED:
+1. if statement.
+2. if-else statement.
+3. Nested if-else.
+4. Else-if ladder.
+5. switch-case statement.
+6. break and default statements.
+
+SAMPLE INPUT/OUTPUT:
+
+Input:
+Enter marks: 85
+Enter grade: A
+
+Output:
+Grade: A
+Remarks: Excellent
