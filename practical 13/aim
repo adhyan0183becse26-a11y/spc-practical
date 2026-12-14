@@ -1,0 +1,19 @@
+AIM:
+To write a C program to count the digits of a given number and display its reverse.
+
+CONCEPTS USED:
+1. while loop.
+2. Modulus operator (%).
+3. Integer division (/).
+4. Digit extraction.
+5. Counter variable.
+6. Number reversal.
+
+SAMPLE INPUT/OUTPUT:
+
+Input:
+Enter a number: 12345
+
+Output:
+Number of digits = 5
+Reverse of the number = 54321
