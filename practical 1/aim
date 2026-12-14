@@ -1,0 +1,16 @@
+PRACTICAL 1: C COMPILER INSTALLATION AND SETUP
+
+AIM:
+To install and configure a C compiler (GCC/Code::Blocks), understand the compilation process and execute the first C program.
+
+CONCEPTS USED:
+1. GCC compiler and Code::Blocks IDE.
+2. Source code and executable files.
+3. Preprocessor, compilation and execution.
+4. Basic structure of a C program.
+
+SAMPLE INPUT/OUTPUT:
+
+Output:
+Hello World!
+
