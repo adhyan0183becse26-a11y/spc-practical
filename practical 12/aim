@@ -1,0 +1,20 @@
+PRACTICAL 12: ARMSTRONG NUMBER USING FOR LOOP (LAB 23–24)
+
+AIM:
+To write a C program to check whether a given number is an Armstrong number using a for loop.
+
+CONCEPTS USED:
+1. for loop.
+2. Modulus operator (%).
+3. Integer division (/).
+4. Digit extraction.
+5. Power calculation.
+6. Conditional statements.
+
+SAMPLE INPUT/OUTPUT:
+
+Input:
+Enter a number: 153
+
+Output:
+153 is an Armstrong number.
