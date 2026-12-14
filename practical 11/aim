@@ -1,0 +1,17 @@
+AIM:
+To write a C program using a while loop to calculate and display the sum of the first N natural numbers.
+
+CONCEPTS USED:
+1. while loop.
+2. Loop initialization and termination.
+3. Increment operator.
+4. Accumulator variable.
+5. Arithmetic operations.
+
+SAMPLE INPUT/OUTPUT:
+
+Input:
+Enter the value of N: 5
+
+Output:
+Sum of first 5 natural numbers = 15
