@@ -1,0 +1,18 @@
+AIM:
+To implement a C program to generate and display the Fibonacci series using iterative statements.
+
+CONCEPTS USED:
+1. Iterative statements.
+2. for loop.
+3. Variables for previous and current terms.
+4. Arithmetic addition.
+5. Sequential number generation.
+
+SAMPLE INPUT/OUTPUT:
+
+Input:
+Enter the number of terms: 7
+
+Output:
+Fibonacci Series:
+0 1 1 2 3 5 8
