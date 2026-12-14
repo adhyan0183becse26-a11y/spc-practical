@@ -1,0 +1,29 @@
+AIM:
+To write C programs using switch-case statements to check whether an input alphabet is a vowel or consonant and whether a number is positive, negative or zero.
+
+CONCEPTS USED:
+1. switch-case statement.
+2. case labels.
+3. break statement.
+4. default statement.
+5. Character handling.
+6. Conditional checking.
+
+SAMPLE INPUT/OUTPUT:
+
+Program 1: Vowel or Consonant
+
+Input:
+Enter an alphabet: A
+
+Output:
+A is a vowel.
+
+
+Program 2: Positive, Negative or Zero
+
+Input:
+Enter a number: -5
+
+Output:
+The number is negative.
