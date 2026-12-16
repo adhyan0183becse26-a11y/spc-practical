@@ -1,0 +1,29 @@
+Aim:
+To write a C program to demonstrate different storage classes in C, namely auto, static, register, and external variables.
+
+Concepts Used:
+1. Storage classes
+2. Auto variable
+3. Static variable
+4. Register variable
+5. External (global) variable
+6. Scope and lifetime of variables
+7. Function calling
+8. Global variable declaration
+
+Sample Input:
+No input required.
+
+Sample Output:
+
+First function call:
+Auto variable = 10
+Static variable = 1
+Register variable = 20
+External variable = 100
+
+Second function call:
+Auto variable = 10
+Static variable = 2
+Register variable = 20
+External variable = 100
