@@ -1,0 +1,31 @@
+Practical 20: Functions for Factorial, Prime Checking and Swapping
+
+Aim:
+To write a C program using user-defined functions to calculate factorial, check whether a number is prime, and swap two numbers using pointers.
+
+Concepts Used:
+1. User-defined functions
+2. Function declaration, definition and calling
+3. Return values
+4. for loop
+5. if-else statements
+6. Pointers
+7. Call by reference
+8. Temporary variable
+9. long long data type
+10. Modulus operator (%)
+
+Sample Input:
+Enter a number for factorial: 5
+
+Enter a number to check prime: 7
+
+Enter two numbers to swap: 10 20
+
+Sample Output:
+Factorial = 120
+
+7 is a Prime number
+
+Before swapping: a = 10, b = 20
+After swapping: a = 20, b = 10
