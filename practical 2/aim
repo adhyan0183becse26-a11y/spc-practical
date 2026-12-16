@@ -1,0 +1,15 @@
+Aim:
+To write a basic C program to display a message using printf() and demonstrate the use of comments.
+
+Concepts Used:
+1. Header file (#include <stdio.h>)
+2. main() function
+3. Single-line comment (//)
+4. printf() function
+5. return 0 statement
+
+Sample Input:
+No input required.
+
+Sample Output:
+Hello C!
