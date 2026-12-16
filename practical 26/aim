@@ -1,0 +1,23 @@
+Aim:
+To write a C program using a structure to store and display student details such as roll number, name and marks.
+
+Concepts Used:
+1. Structure declaration
+2. struct keyword
+3. Structure variable
+4. Structure members
+5. Dot (.) operator
+6. Character array (string)
+7. scanf() and printf()
+8. Formatted input and output
+
+Sample Input:
+Enter student roll number: 101
+Enter student name: Adhyan Sood
+Enter student marks: 89.5
+
+Sample Output:
+Student Details:
+Roll Number = 101
+Name = Adhyan Sood
+Marks = 89.50
