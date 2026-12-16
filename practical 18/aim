@@ -1,0 +1,28 @@
+Practical 18: Fibonacci Series, Sum of Even Numbers and Jump Statements
+
+Aim:
+To write a C program to print the first 10 Fibonacci numbers, calculate the sum of even numbers up to N, and demonstrate break, continue, and goto statements.
+
+Concepts Used:
+1. for loop
+2. Fibonacci series
+3. Addition and assignment operators
+4. Modulus operator (%)
+5. continue statement
+6. break statement
+7. goto statement and label
+8. scanf() and printf()
+
+Sample Input:
+Enter N for sum of even numbers: 10
+
+Sample Output:
+
+(a) First 10 Fibonacci numbers:
+0 1 1 2 3 5 8 13 21 34
+
+(b) Sum of even numbers till 10 = 30
+
+(c) Loop with break, continue, and goto:
+1 2 4
+Jumped out of loop using goto when i = 5
