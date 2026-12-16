@@ -1,0 +1,20 @@
+Practical 19: Prime Numbers Using User-Defined Function
+
+Aim:
+To write a C program using a user-defined function to display all prime numbers within a given interval.
+
+Concepts Used:
+1. User-defined function
+2. Function declaration and function calling
+3. Return statement
+4. for loop
+5. if statement
+6. Modulus operator (%)
+7. Prime number checking
+
+Sample Input:
+Enter lower and upper intervals: 10 30
+
+Sample Output:
+Prime numbers between 10 and 30 are:
+11 13 17 19 23 29
