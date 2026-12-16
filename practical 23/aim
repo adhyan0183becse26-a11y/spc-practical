@@ -1,0 +1,22 @@
+Aim:
+To write a C program to find and display duplicate elements in a one-dimensional array.
+
+Concepts Used:
+1. One-dimensional array
+2. Array traversal
+3. Nested for loops
+4. if statement
+5. Comparison operator (==)
+6. break statement
+7. Flag variable
+8. scanf() and printf()
+
+Sample Input:
+Enter number of elements: 6
+
+Enter array elements:
+2 4 5 4 7 2
+
+Sample Output:
+Duplicate elements are:
+2 4
