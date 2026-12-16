@@ -1,0 +1,36 @@
+Aim:
+To write a C program to calculate the total, average, highest and lowest marks of 5 students using a one-dimensional array and perform addition of two 2×2 matrices using two-dimensional arrays.
+
+Concepts Used:
+1. One-dimensional arrays
+2. Two-dimensional arrays
+3. Array declaration and initialization
+4. Array indexing
+5. Nested for loops
+6. Matrix addition
+7. if statements
+8. Accumulator variable
+9. Total and average calculation
+10. scanf() and printf()
+
+Sample Input:
+Enter marks of 5 students:
+80 90 70 85 95
+
+Enter elements of first 2x2 matrix:
+1 2
+3 4
+
+Enter elements of second 2x2 matrix:
+5 6
+7 8
+
+Sample Output:
+Total Marks = 420
+Average Marks = 84.00
+Highest Marks = 95
+Lowest Marks = 70
+
+Addition of matrices:
+6 8
+10 12
