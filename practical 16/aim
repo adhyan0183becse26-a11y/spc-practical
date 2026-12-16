@@ -1,31 +1,34 @@
 Practical 16: Star Patterns Using Nested Loops
 
 Aim:
-To write a C program using nested loops to print increasing and centered triangular star patterns.
+To write a C program using nested loops to print square, right-angled triangle, and shifted triangle star patterns.
 
 Concepts Used:
 1. Nested for loops
 2. Outer loop for rows
-3. Inner loop for printing spaces and stars
-4. printf() for displaying patterns
+3. Inner loop for columns
+4. Conditional loop limits
+5. Printing spaces and stars using printf()
 
 Sample Input:
-Enter number of rows: 5
+Enter number of rows: 4
 
 Sample Output:
 
-Increasing Triangle:
+Square Pattern:
+* * * *
+* * * *
+* * * *
+* * * *
 
+Right-Angled Triangle:
 *
-**
-***
-****
-*****
+* *
+* * *
+* * * *
 
-Centered Triangle:
-
-    *
-   ***
-  *****
- *******
-*********
+Shifted Triangle:
+      *
+    * *
+  * * *
+* * * *
