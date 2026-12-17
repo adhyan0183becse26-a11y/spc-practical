@@ -1,1 +1,27 @@
+Aim
 
+To declare and initialize variables of different data types and constants, and display their values.
+
+Concepts Used
+
+Variable declaration and initialization
+
+int, float and char
+
+#define symbolic constant
+
+printf() and format specifiers
+
+Sample Input/Output
+
+Input: No input required.
+
+Output:
+
+Age = 17
+
+Marks = 85.50
+
+Grade = A
+
+PI = 3.14
