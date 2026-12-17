@@ -1,0 +1,21 @@
+Aim
+
+To demonstrate different data types and type modifiers, display their sizes using sizeof(), and perform sample arithmetic operations.
+
+Concepts Used
+
+int, short int, long int, unsigned int
+
+float, double and char
+
+sizeof operator
+
+Format specifiers
+
+Arithmetic operations
+
+Sample Input/Output
+
+Input: No input required.
+
+Output: Displays the values and sizes of the declared data types, followed by arithmetic results.
