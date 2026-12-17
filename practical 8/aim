@@ -1,0 +1,20 @@
+Aim
+
+To find the maximum of three numbers using the conditional operator and demonstrate type casting between int, float and char types.
+
+Concepts Used
+
+Conditional/ternary operator (?:)
+
+Implicit type conversion
+
+Explicit type casting
+
+Data type conversion
+
+Sample Input/Output
+
+Sample: Enter three numbers: 12 25 18
+
+Output: Maximum = 25
+
