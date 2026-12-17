@@ -1,0 +1,23 @@
+Practical 3: Macros and #define 
+Aim
+
+To write a C program using the #define preprocessor directive to define a constant and perform a calculation.
+
+Concepts Used
+
+Preprocessor directive
+
+#define
+
+Symbolic constants
+
+Arithmetic operators
+
+printf() and scanf()
+
+Sample Input/Output
+
+Input:
+Enter radius: 5
+Output:
+Area = 78.50
