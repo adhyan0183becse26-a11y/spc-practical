@@ -1,0 +1,31 @@
+Aim
+
+To write a menu-driven C program demonstrating built-in string functions such as strlen(), strcat(), strcpy(), strcmp() and strrev().
+
+Concepts Used
+
+Character arrays and strings
+
+string.h header file
+
+strlen(), strcpy(), strcat() and strcmp()
+
+Menu-driven program
+
+do-while loop
+
+switch-case
+
+Sample Input/Output
+
+Sample input:
+
+First string: Hello
+
+Second string: World
+
+Choice: 1
+
+Sample output:
+
+Length = 5
