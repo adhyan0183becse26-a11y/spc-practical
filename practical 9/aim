@@ -1,0 +1,33 @@
+Aim
+
+To write a C program to evaluate the four mathematical expressions specified in the lab plan.
+
+Concepts Used
+
+double data type
+
+Arithmetic operators
+
+Operator precedence
+
+sqrt() from math.h
+
+scanf() and printf()
+
+Sample Input/Output
+
+Input:
+
+Enter values for u, a, t: 5 2 3
+
+Enter values for b, c, p: 16 2 3
+
+Output:
+
+(i)   V = 11.00
+
+(ii)  S = 24.00
+
+(iii) T = 26.00
+
+(iv)  H = 16.28
