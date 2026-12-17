@@ -1,0 +1,33 @@
+Aim
+
+To accept a student's name, age and marks in three subjects and display the details in a formatted manner.
+
+Concepts Used
+
+Character arrays
+
+int and float data types
+
+scanf() and printf()
+
+Format specifiers %s, %d and %f
+
+Sample Input/Output
+
+Input:
+
+Enter name: Riya
+
+Enter age: 18
+
+Enter marks in three subjects: 85 90 88
+
+Output:
+
+Student Details
+
+Name: Riya
+
+Age: 18
+
+Marks: 85.00 90.00 88.00
