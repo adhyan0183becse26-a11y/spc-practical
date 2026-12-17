@@ -1,0 +1,25 @@
+Aim
+
+To demonstrate arithmetic, relational, logical, assignment, increment/decrement and bitwise operators.
+
+Concepts Used
+
+Arithmetic and modulus operators
+
+Relational operators
+
+Logical operators
+
+Assignment operators
+
+Pre/post increment and decrement
+
+Bitwise AND, OR, XOR, NOT and shifts
+
+Sample Input/Output
+
+Input:
+
+Enter two integers: 10 5
+
+Output: Displays the results of arithmetic, relational, logical, assignment, increment/decrement and bitwise operations.
